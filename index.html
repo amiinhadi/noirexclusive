@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noir Exclusive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="Noir Aurea home">Noir Aurea</a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" data-nav>
+      <a href="#notes">Notes</a>
+      <a href="#ritual">Ritual</a>
+      <a href="#editions">Editions</a>
+      <a href="#order">Reserve</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Noir Aurea perfume introduction">
+      <img class="hero-image" src="assets/hero-perfume.png" alt="Black and gold luxury perfume bottle on a dark studio surface">
+      <div class="hero-scrim"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Extrait de Parfum</p>
+        <h1>Noir Aurea</h1>
+        <p class="hero-copy">A luminous black fragrance built from saffron, smoked rose, amber resin, and sandalwood for a lasting evening signature.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#order">Order Now</a>
+          <a class="button button-ghost" href="#notes">Explore Notes</a>
+        </div>
+      </div>
+      <div class="hero-meta reveal" aria-label="Product details">
+        <span>50 ml</span>
+        <span>32% concentration</span>
+        <span>Made in Grasse</span>
+      </div>
+    </section>
+
+    <section class="intro section reveal" id="notes">
+      <div class="section-kicker">Olfactive Profile</div>
+      <div class="intro-grid">
+        <h2>Dark florals, molten woods, and a trace of gold on skin.</h2>
+        <p>Noir Aurea opens with a clean flash of citrus and saffron before settling into black rose, resinous amber, and polished cedar. The drydown is warm, smooth, and deliberate.</p>
+      </div>
+      <div class="notes-grid" aria-label="Fragrance notes">
+        <article class="note-card">
+          <span>Top</span>
+          <h3>Saffron Veil</h3>
+          <p>Bergamot, pink pepper, and saffron create a bright first impression.</p>
+        </article>
+        <article class="note-card">
+          <span>Heart</span>
+          <h3>Black Rose</h3>
+          <p>Velvet rose, jasmine smoke, and incense lend depth without heaviness.</p>
+        </article>
+        <article class="note-card">
+          <span>Base</span>
+          <h3>Amber Woods</h3>
+          <p>Labdanum, sandalwood, cedar, and musk leave a golden trail.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ritual section" id="ritual">
+      <div class="ritual-copy reveal">
+        <div class="section-kicker">The Ritual</div>
+        <h2>Composed for low light, tailored rooms, and quiet entrances.</h2>
+        <p>Two sprays are enough: one at the pulse, one through the collar. The formula blooms slowly, holding its shape from first pour to final hour.</p>
+      </div>
+      <div class="stats reveal">
+        <div>
+          <strong>12h</strong>
+          <span>wear time</span>
+        </div>
+        <div>
+          <strong>4</strong>
+          <span>season depth</span>
+        </div>
+        <div>
+          <strong>01</strong>
+          <span>signature scent</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section editions reveal" id="editions">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker">Editions</div>
+          <h2>Select your finish.</h2>
+        </div>
+        <p>Each edition uses the same extrait formula with a different presentation for travel, display, or gifting.</p>
+      </div>
+      <div class="edition-layout">
+        <div class="edition-list" role="tablist" aria-label="Perfume editions">
+          <button class="edition-option active" type="button" data-edition="classic" role="tab" aria-selected="true">
+            <span>Classic Black</span>
+            <strong>$180</strong>
+          </button>
+          <button class="edition-option" type="button" data-edition="gold" role="tab" aria-selected="false">
+            <span>Gold Lacquer</span>
+            <strong>$240</strong>
+          </button>
+          <button class="edition-option" type="button" data-edition="travel" role="tab" aria-selected="false">
+            <span>Travel Atelier</span>
+            <strong>$96</strong>
+          </button>
+        </div>
+        <article class="edition-detail" aria-live="polite">
+          <p class="eyebrow" data-edition-label>50 ml extrait</p>
+          <h3 data-edition-title>Classic Black</h3>
+          <p data-edition-copy>A mirrored black bottle with brushed gold hardware, boxed in a rigid case with a satin pull.</p>
+          <a class="button button-primary" href="#order" data-edition-cta>Reserve Classic</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="order section reveal" id="order">
+      <div>
+        <div class="section-kicker">Private Release</div>
+        <h2>Reserve the first batch.</h2>
+        <p>Join the release list for early access, refill invitations, and atelier notes.</p>
+      </div>
+      <form class="signup-form" data-form>
+        <label for="email">Email address</label>
+        <div class="input-row">
+          <input id="email" name="email" type="email" placeholder="name@example.com" required>
+          <button class="button button-primary" type="submit">Reserve</button>
+        </div>
+        <p class="form-status" data-form-status aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Noir Aurea</span>
+    <span>Luxury fragrance concept</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
